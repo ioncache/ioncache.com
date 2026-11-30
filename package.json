@@ -21,7 +21,7 @@
     "@commitlint/cli": "^21.2.1",
     "@commitlint/config-conventional": "^21.0.2",
     "husky": "^9.1.7",
-    "lint-staged": "^17.2.0",
+    "lint-staged": "^17.6.2",
     "markdownlint-cli2": "^0.24.2",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.80.0"
