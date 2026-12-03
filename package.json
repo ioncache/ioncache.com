@@ -24,7 +24,7 @@
     "lint-staged": "^17.6.3",
     "markdownlint-cli2": "^0.24.2",
     "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0"
+    "oxlint": "^1.96.0"
   },
   "engines": {
     "node": ">=20"
